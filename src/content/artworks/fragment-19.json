@@ -1,0 +1,27 @@
+{
+  "title": "Fragment 19",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "Aluminium",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/fragment-19/01.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/fragment-19/02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/fragment-19/03.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/fragment-19/04.jpg",
+      "alt": ""
+    }
+  ]
+}
