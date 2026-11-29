@@ -1,0 +1,27 @@
+{
+  "title": "Fragment 18",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/fragment-18/01.jpg",
+      "alt": "",
+      "focalPoint": {
+        "x": 0.6328,
+        "y": 0.5
+      }
+    },
+    {
+      "src": "/src/assets/artworks/fragment-18/02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/fragment-18/03.jpg",
+      "alt": ""
+    }
+  ]
+}
