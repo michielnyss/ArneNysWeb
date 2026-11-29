@@ -1,0 +1,15 @@
+{
+  "title": "Waterzoeker",
+  "year": 2023,
+  "order": -1,
+  "description": "",
+  "medium": "",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/waterzoeker/01.jpg",
+      "alt": ""
+    }
+  ]
+}
