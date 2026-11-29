@@ -1,0 +1,23 @@
+{
+  "title": "Escaping the sharkman",
+  "year": 2025,
+  "order": -1,
+  "description": "",
+  "medium": "",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/escaping-the-sharkman/01.jpg",
+      "alt": "",
+      "focalPoint": {
+        "x": 0.693,
+        "y": 0.5
+      }
+    },
+    {
+      "src": "/src/assets/artworks/escaping-the-sharkman/02.jpg",
+      "alt": ""
+    }
+  ]
+}
