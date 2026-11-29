@@ -1,0 +1,15 @@
+{
+  "title": "Monkey business",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/monkey-business/01.jpg",
+      "alt": ""
+    }
+  ]
+}
