@@ -1,0 +1,19 @@
+{
+  "title": "Pierced fish",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "Plaster, Epoxy",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/pierced-fish/01.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/pierced-fish/02.jpg",
+      "alt": ""
+    }
+  ]
+}
