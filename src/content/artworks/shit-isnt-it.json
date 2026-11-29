@@ -3,25 +3,21 @@
   "year": 2023,
   "order": 18,
   "description": "",
-  "medium": "",
+  "medium": "Plaster",
   "dimensions": "30 × 36 cm",
   "status": "",
   "gallery": [
     {
-      "src": "/src/assets/artworks/shit-isnt-it/01.jpg",
-      "alt": "Shit, isn't it, Arne Nys",
+      "src": "/src/assets/artworks/shit-isnt-it/03.jpg",
+      "alt": "",
       "focalPoint": {
-        "x": 0.5,
+        "x": 0.518,
         "y": 0.5
       }
     },
     {
-      "src": "/src/assets/artworks/shit-isnt-it/02.jpg",
-      "alt": "Shit, isn't it, Arne Nys",
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0.5
-      }
+      "src": "/src/assets/artworks/shit-isnt-it/04.jpg",
+      "alt": ""
     }
   ],
   "legacySlug": "shit-isnt-it"
