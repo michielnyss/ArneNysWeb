@@ -1,0 +1,19 @@
+{
+  "title": "Hit the roat",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "Oil on wood",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/hit-the-roat/01.jpg",
+      "alt": "",
+      "focalPoint": {
+        "x": 0.4686,
+        "y": 0.5
+      }
+    }
+  ]
+}
