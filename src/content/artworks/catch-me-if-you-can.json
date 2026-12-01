@@ -1,0 +1,15 @@
+{
+  "title": "Catch me if you can",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "Oil on wood",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/catch-me-if-you-can/01.jpg",
+      "alt": ""
+    }
+  ]
+}
