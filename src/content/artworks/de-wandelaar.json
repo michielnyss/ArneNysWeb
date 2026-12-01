@@ -1,0 +1,19 @@
+{
+  "title": "De wandelaar",
+  "year": 2023,
+  "order": -1,
+  "description": "",
+  "medium": "Iron, self hardening clay, paint, epoxy",
+  "dimensions": "138 cm",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/de-wandelaar/01.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/de-wandelaar/02.jpg",
+      "alt": ""
+    }
+  ]
+}
