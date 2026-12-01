@@ -1,0 +1,27 @@
+{
+  "title": "Paradise",
+  "year": 2026,
+  "order": -1,
+  "description": "",
+  "medium": "Acryl on wood",
+  "dimensions": "",
+  "status": "",
+  "gallery": [
+    {
+      "src": "/src/assets/artworks/paradise/01.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/paradise/02.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/paradise/03.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/src/assets/artworks/paradise/04.jpg",
+      "alt": ""
+    }
+  ]
+}
